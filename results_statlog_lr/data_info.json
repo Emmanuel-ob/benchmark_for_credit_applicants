@@ -1,0 +1,14 @@
+{
+  "n": 1000,
+  "default_rate": 0.3,
+  "n_young": 149,
+  "young_default_rate": 0.40939597315436244,
+  "older_default_rate": 0.2808460634547591,
+  "min_start_age_calibrated": 13,
+  "real_rows_breaking_rules_pct": 0.0,
+  "model": "lr",
+  "repeats": 10,
+  "folds": 5,
+  "seed": 0,
+  "audit_n_per_class": 200
+}
